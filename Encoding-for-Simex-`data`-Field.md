@@ -29,3 +29,6 @@ val simexRequest = Simex(..., data = data)
 
 The first argument to encode is a `Option[String]` that sets the `Datum`'s `check` property.
 
+## Creating Encoders to Handle Specific objects
+TODO
+
