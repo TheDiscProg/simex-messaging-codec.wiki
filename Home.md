@@ -2,6 +2,8 @@ Welcome to the **simex-messaging-codec** wiki!
 
 This wiki describes how you can use simex-messaging-codec in your application.
 
+**_Please Note that this library is only compatible with Scala 3.7 and upwards_**
+
 ## Overview
 This library provides encoders and decoders that will convert your business logic case classes for setting the `data` property in the Simex message, and vice versa. Please see the individual pages for encoding and decoding.
 
