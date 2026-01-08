@@ -9,7 +9,7 @@ To use it in your SBT project:
 
 _libraryDependencies += "io.github.thediscprog" %% "simex-messaging-codec" % latestVersion_
 
-Latest Version: 0.1.0
+Latest Version: 0.1.1
 
 ## Overview
 This library provides automatically generated encoders and decoders that will convert your business logic case classes for setting the `data` property in the Simex message, and vice versa. Please see the individual pages for encoding and decoding.
