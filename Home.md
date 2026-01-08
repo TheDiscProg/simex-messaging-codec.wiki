@@ -12,7 +12,7 @@ _libraryDependencies += "io.github.thediscprog" %% "simex-messaging-codec" % lat
 Latest Version: 0.1.0
 
 ## Overview
-This library provides encoders and decoders that will convert your business logic case classes for setting the `data` property in the Simex message, and vice versa. Please see the individual pages for encoding and decoding.
+This library provides automatically generated encoders and decoders that will convert your business logic case classes for setting the `data` property in the Simex message, and vice versa. Please see the individual pages for encoding and decoding.
 
 1. [Encoding](https://github.com/TheDiscProg/simex-messaging-codec/wiki/Encoding-for-Simex-%60data%60-Field)
 2. [Decoding](https://github.com/TheDiscProg/simex-messaging-codec/wiki/Home) - TODO
