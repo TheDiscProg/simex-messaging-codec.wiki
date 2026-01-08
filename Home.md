@@ -6,7 +6,10 @@ This wiki describes how you can use simex-messaging-codec in your application.
 
 
 To use it in your SBT project:
-__libraryDependencies += "io.github.thediscprog" %% "simex-messaging-codec" % latestVersion__
+
+_libraryDependencies += "io.github.thediscprog" %% "simex-messaging-codec" % latestVersion_
+
+Latest Version: 0.1.0
 
 ## Overview
 This library provides encoders and decoders that will convert your business logic case classes for setting the `data` property in the Simex message, and vice versa. Please see the individual pages for encoding and decoding.
