@@ -1,3 +1,9 @@
-Welcome to the simex-messaging-codec wiki!
+Welcome to the **simex-messaging-codec** wiki!
 
 This wiki describes how you can use simex-messaging-codec in your application.
+
+## Overview
+This library provides encoders and decoders that will convert your business logic case classes for setting the `data` property in the Simex message, and vice versa. Please see the individual pages for encoding and decoding.
+
+[Encoding](https://github.com/TheDiscProg/simex-messaging-codec/wiki/Home) - TODO
+[Decoding](https://github.com/TheDiscProg/simex-messaging-codec/wiki/Home) - TODO
