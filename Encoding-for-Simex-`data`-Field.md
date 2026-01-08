@@ -27,5 +27,5 @@ val data: Vector[Datum] = encoder.encode(None, myCase)
 val simexRequest = Simex(..., data = data)
 ```
 
-The first argument in the `encode` method is the optional string for `check` parameter.
+The first argument to encode is a `Option[String]` that sets the `Datum`'s `check` property.
 
